@@ -3,7 +3,7 @@
  "package": "pelinkdesktop",
  "version": "1.0.0",
  "title": "مكتبة pelinkdesktop للغة APL",
- "description": "مكتبة pelinkdesktop للغة APL. كلمات عربية للغة APL تلف حزمة pelinkdesktop.",
+ "description": "مشغّل فيديو يزامن التشغيل عبر الشبكة بأسماء عربية: الرسائل والتحكّم والواجهة.",
  "entry": "pelinkdesktop_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
