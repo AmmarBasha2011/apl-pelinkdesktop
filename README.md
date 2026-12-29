@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pelinkdesktop للغة APL
 
 مكتبة pelinkdesktop للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pelinkdesktop`.
